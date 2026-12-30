@@ -7,7 +7,7 @@ namespace CarService
     public partial class AdminForm : Form
     {
         int companyId;               // এই company র id  (login করা Admin এর UserId)
-        string companyName = "";     // company র নাম
+        string companyName = "";     // company র নাম 
 
         Rectangle card = new Rectangle(20, 15, 1060, 670);   // মাঝের কাচের কার্ড (default size)
 
